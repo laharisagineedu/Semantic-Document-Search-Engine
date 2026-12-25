@@ -1,0 +1,9 @@
+test_id,test_case,expected_result,actual_result,status
+T01,Eight fictional records and required fields,8 rows; title/category/date populated,8 rows; all required fields populated,PASS
+T02,"Cosine: (1,0) vs (1,1)",0.7071,0.7071,PASS
+T03,"Cosine: (1,0) vs (0,1)",0.0000,0.0000,PASS
+T04,Relevant semantic query: how can I make websites usable for everyone,W06,W06 Designing Accessible Websites score=1.0,PASS
+T05,Relevant semantic query: put my app online using hosted cloud servers,W05,W05 Cloud Deployment Workshop score=1.0,PASS
+T06,Relevant semantic query: learn to stop phishing and protect passwords,W03,W03 Cybersecurity Essentials score=1.0,PASS
+T07,Unrelated query: banana smoothie recipe,Top score below 0.50; do not display,W01 AI for Beginners score=0.0,PASS
+T08,Lexical vs semantic paraphrase,Semantic score greater than lexical score,lexical=0.0000; concept-vector cosine=1.0000,PASS

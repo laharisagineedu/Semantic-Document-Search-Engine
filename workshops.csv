@@ -1,0 +1,9 @@
+id,title,category,date,description
+W01,AI for Beginners,Artificial Intelligence,2027-01-12,"A practical introduction to machine learning, neural networks, and building simple predictive models."
+W02,Python Automation Lab,Programming,2027-01-18,"Learn to automate repetitive office tasks, organize files, and process spreadsheets using Python scripts."
+W03,Cybersecurity Essentials,Security,2027-01-22,"Understand password safety, phishing attacks, secure networks, and basic threat prevention."
+W04,Data Storytelling with Charts,Data Science,2027-02-02,"Turn datasets into clear visual stories using charts, dashboards, and exploratory data analysis."
+W05,Cloud Deployment Workshop,Cloud Computing,2027-02-10,"Deploy a small web application to cloud infrastructure and learn hosting, scaling, and monitoring basics."
+W06,Designing Accessible Websites,Web Design,2027-02-14,"Create inclusive websites with readable layouts, keyboard navigation, and accessible interface patterns."
+W07,Robotics and Sensors,Robotics,2027-02-20,"Explore sensors, microcontrollers, robot movement, and simple automation projects."
+W08,Resume and Interview Practice,Career Skills,2027-02-25,"Improve your resume, explain projects clearly, and practise common technical interview questions."
