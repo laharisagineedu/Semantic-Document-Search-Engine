@@ -76,6 +76,8 @@ A simple display rule is to show a result only when its semantic score is at lea
 
 ## 5. OpenAI and Gemini embedding pseudocode
 
+**Implementation note:** This project demonstrates OpenAI and Gemini embedding workflows using pseudocode only. It does not make live API calls or generate real OpenAI/Gemini embeddings. The working search engine uses manually curated concept vectors for educational purposes. The selected provider and model are recorded in the proposed index metadata.
+
 ```text
 INDEXING:
   choose provider = OpenAI or Gemini
